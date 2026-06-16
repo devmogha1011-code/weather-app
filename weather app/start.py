@@ -7,7 +7,8 @@ response =requests.get(
 print(response.json())
 import requests
 
-API_KEY = "8e783121feadbb6a47e5c1b8e0bfc731"
+import os
+API_KEY = os.getenv("API_KEY")
 
 city = input("Enter city name: ")
 
